@@ -19,7 +19,7 @@ developer = {
     "role": "Backend Developer",
     "tech_stack": {
         "backend": ["Python", "Django", "Java (Servlet)", "REST APIs", "C#", ".NET"],
-        "frontend": ["HTML", "CSS", "JavaScript"],
+        "frontend": ["React", "HTML", "CSS", "JavaScript"],
         "database": ["PostgreSQL", "MySQL"]
     },
     "tools": ["Git", "Linux"],
