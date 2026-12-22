@@ -16,7 +16,7 @@
 ```python
 developer = {
     "name": "Anish Kumal",
-    "role": "Backend Developer",
+    "role": "Software Developer",
     "tech_stack": {
         "backend": ["Python", "Django", "Java (Servlet)", "REST APIs", "C#", ".NET"],
         "frontend": ["React", "HTML", "CSS", "JavaScript"],
