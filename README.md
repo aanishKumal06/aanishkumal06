@@ -32,7 +32,7 @@ developer = {
 
 ## 👨‍💻 About Me
 
-I'm a passionate **Backend Developer** who loves crafting reliable, scalable, and maintainable server-side systems. With a strong foundation in **Python/Django** and **Java (Servlet & Maven)**, I focus on building APIs and backend architectures that drive modern web.
+I'm a passionate **Software Developer** who loves crafting reliable, scalable, and maintainable server-side systems. With a strong foundation in **Python/Django** and **Java (Servlet & Maven)**, I focus on building APIs and backend architectures that drive modern web.
 
 
 <br>
